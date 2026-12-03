@@ -1,0 +1,20 @@
+<button type="submit">ОТПРАВИТЬ ЗАЯВЛЕНИЕ</button>
+<p id="status"></p>
+</form>
+</main>
+
+<footer>
+Fammilien Cosmos © 2026
+<br>Официальная электронная приёмная
+</footer>
+
+<script>
+document.getElementById("application").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("status").textContent=
+"Форма готова. Ожидается подключение системы отправки заявок.";
+});
+</script>
+
+</body>
+</html>
